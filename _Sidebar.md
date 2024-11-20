@@ -1,4 +1,7 @@
 <details>
+  <summary>Home</summary>
+</details>
+<details>
   <summary>Sprint 3</summary>
   <ul style="list-style-type:none;">
     <li><a href="Sprint-3#sprint-goal">Sprint Goal</a></li>
