@@ -5,11 +5,11 @@
 
 ## Team Roles
 
-- **Scrum Master**: [Member 1](Link-to-Member-1-Profile)
-- **Product Owner**: [Member 2](Link-to-Member-2-Profile)
+- **Scrum Master**: [Mihaela Buturuga](https://github.com/mbuturuga)
+- **Product Owner**: [Hao Yang](https://github.com/yanghao1005)
 - **Developers**:
-  - [Member 3](Link-to-Member-3-Profile)
-  - [Member 4](Link-to-Member-4-Profile)
+  - [Eric López](https://github.com/ericlopezsegui)
+  - [Ahmet Patkovic](https://github.com/PatakDuck)
 
 ## Sprint Goal
 
