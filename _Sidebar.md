@@ -1,3 +1,3 @@
-# Sprints
-
-- [Sprint3](Sprint3)
+<details>
+  <summary>Sprint 3</summary>
+</details>
