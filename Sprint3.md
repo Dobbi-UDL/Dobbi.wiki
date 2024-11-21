@@ -28,7 +28,9 @@ For more detailed requirements and deliverables, please refer to the [Teacher's 
 
 ## Sprint Planning
 
-Sprint Planning was conducted on **[Planning Date]**. During this meeting, we:
+Sprint Planning was scheduled for **21/11/2024**.
+
+During this meeting, we:
 
 - Defined the sprint goal.
 - Selected backlog items to work on.
@@ -59,6 +61,14 @@ We have scheduled two types of meetings for Sprint 3:
 | Daily Standup    | [Date]         | Discuss progress and blockers       | [Daily Standup 3 Notes](Link-to-Daily-Standup-3) |
 | Daily Standup    | [Date]         | Discuss progress and blockers       | [Daily Standup 4 Notes](Link-to-Daily-Standup-4) |
 | ...              | ...            | ...                                 | ...                                            |
+
+## Project Risk Analysis
+The risk analysis for the project was presented on the **20/11/2024**. 
+
+The initial risk analysis document was reviewed and updated based on feedback from the teacher, acting as a Quality & Review Team.
+
+The complete risk analysis document and the feedback received can be found here:
+- [Risk Analysis Notes](Project-Risk-Analysis)
 
 ## Sprint Review
 
