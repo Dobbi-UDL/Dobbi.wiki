@@ -24,7 +24,7 @@ The deliverables for Sprint 3 include:
 - Presentation (20%)
 - Retrospective
 
-For more detailed requirements and deliverables, please refer to the [Teacher's Instructions for Sprint 3](Link-to-Detailed-Instructions).
+For more detailed requirements and deliverables, please refer to the [Teacher's Instructions for Sprint 3](Sprint-3-Instructions).
 
 ## Sprint Planning
 
@@ -38,7 +38,7 @@ During this meeting, we:
 
 Detailed notes can be found here:
 
-- [Sprint 3 Planning Meeting Notes](Link-to-Sprint-3-Planning)
+- [Sprint 3 Planning Meeting Notes](Sprint-3-Planning)
 
 ## Meetings
 
@@ -76,7 +76,7 @@ The Sprint Review is scheduled for **[Review Date]**. We will present the comple
 
 More details:
 
-- [Sprint 3 Review Notes](Link-to-Sprint-3-Review)
+- [Sprint 3 Review Notes](Sprint-3-Review)
 
 ## Sprint Retrospective
 
@@ -84,4 +84,4 @@ The Sprint Retrospective will be held on **[Retro Date]**. The team will evaluat
 
 More details:
 
-- [Sprint 3 Retrospective Notes](Link-to-Sprint-3-Retrospective)
+- [Sprint 3 Retrospective Notes](Sprint-3-Retrospective)
