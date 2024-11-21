@@ -1,5 +1,3 @@
-# Project Risk Analysis
-
 ## Introduction
 
 Following a master class on risk analysis and mitigation led by Professor Josep Ramon Freixanet, we conducted a comprehensive risk analysis for our project. The goal was to identify potential risks and develop strategies to mitigate them using the Project Risk Assessment Matrix (PRAM) template provided.
