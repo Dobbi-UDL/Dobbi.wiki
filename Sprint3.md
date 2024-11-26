@@ -13,9 +13,9 @@
 
 ## Sprint Goal
 
-For Sprint 3, we aim to **[insert specific sprint goals or objectives here]**. 
+For Sprint 3, we aim to **Deliver a Functional Product**.
 
-This will involve **[briefly describe key tasks or features to be developed]**.
+This will involve completing basic funcionality of the core remaining features, ensuring the app is functional and ready. Other less critical features will be postponed for Christmas break.
 
 ## Sprint Instructions
 The deliverables for Sprint 3 include:
@@ -52,15 +52,15 @@ We have scheduled two types of meetings for Sprint 3:
 
 ### Meeting Schedule
 
-| Meeting Type     | Date           | Purpose                             | Link                                          |
-|------------------|----------------|-------------------------------------|-----------------------------------------------|
-| Weekly Planning  | [Date]         | Plan weekly tasks and goals         | [Weekly Planning Notes](Link-to-Weekly-Planning) |
-| Daily Standup    | [Date]         | Discuss progress and blockers       | [Daily Standup 1 Notes](Link-to-Daily-Standup-1) |
-| Daily Standup    | [Date]         | Discuss progress and blockers       | [Daily Standup 2 Notes](Link-to-Daily-Standup-2) |
-| Weekly Planning  | [Date]         | Plan weekly tasks and goals         | [Weekly Planning Notes](Link-to-Weekly-Planning-2) |
-| Daily Standup    | [Date]         | Discuss progress and blockers       | [Daily Standup 3 Notes](Link-to-Daily-Standup-3) |
-| Daily Standup    | [Date]         | Discuss progress and blockers       | [Daily Standup 4 Notes](Link-to-Daily-Standup-4) |
-| ...              | ...            | ...                                 | ...                                            |
+| Meeting Type     | Date           | Link                                          |
+|------------------|----------------|-----------------------------------------------|
+| Weekly Planning  | 25/11/2024     | [Weekly Planning Notes](Sprint-3-Weekly-1)    |
+| Daily Standup    | [Date]         | [Daily Standup 1 Notes](Sprint-3-Daily-1)     |
+| Daily Standup    | [Date]         | [Daily Standup 2 Notes](Sprint-3-Daily-2)     |
+| Weekly Planning  | [Date]         | [Weekly Planning Notes](Sprint-3-Weekly-2)    |
+| Daily Standup    | [Date]         | [Daily Standup 3 Notes](Sprint-3-Daily-3)     |
+| Daily Standup    | [Date]         | [Daily Standup 4 Notes](Sprint-3-Daily-4)     |
+
 
 ## Project Risk Analysis
 The risk analysis for the project was presented on the **20/11/2024**. 
