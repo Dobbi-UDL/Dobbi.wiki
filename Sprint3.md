@@ -61,6 +61,15 @@ We have scheduled two types of meetings for Sprint 3:
 | Daily Standup    | [Date]         | [Daily Standup 3 Notes](Sprint-3-Daily-3)     |
 | Daily Standup    | [Date]         | [Daily Standup 4 Notes](Sprint-3-Daily-4)     |
 
+### Client Feedback 
+Feedback from teachers acting as clients can be found here:
+
+| Date           | Link                                          |
+|----------------|-----------------------------------------------|
+| 25/11/24         | [Client Feedback 1](Sprint-3-Client-Feedback-1)       |
+| [Date]         | [Client Feedback 2](Sprint-3-Client-Feedback-2)       |
+
+
 
 ## Project Risk Analysis
 The risk analysis for the project was presented on the **20/11/2024**. 
