@@ -14,8 +14,6 @@
 ## 📝 Completed Work
 
 ### Hao Yang
-
-### Hao Yang
 - **Admin Dashboard:**
     - Created admin dashboard displaying admin and company tables
     - Worked on admin login and database schema for admins
