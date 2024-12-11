@@ -55,18 +55,16 @@ We have scheduled two types of meetings for Sprint 3:
 | Meeting Type     | Date           | Link                                          |
 |------------------|----------------|-----------------------------------------------|
 | Weekly Planning  | 25/11/2024     | [Weekly Planning Notes](Sprint-3-Weekly-1)    |
-| Daily Standup    | [Date]         | [Daily Standup 1 Notes](Sprint-3-Daily-1)     |
-| Daily Standup    | [Date]         | [Daily Standup 2 Notes](Sprint-3-Daily-2)     |
-| Weekly Planning  | [Date]         | [Weekly Planning Notes](Sprint-3-Weekly-2)    |
-| Daily Standup    | [Date]         | [Daily Standup 3 Notes](Sprint-3-Daily-3)     |
-| Daily Standup    | [Date]         | [Daily Standup 4 Notes](Sprint-3-Daily-4)     |
+| Weekly Planning  | 03/12/2024     | [Weekly Planning Notes](Sprint-3-Weekly-2)    |
+| Weekly Planning  | 11/12/2024     | [Weekly Planning Notes](Sprint-3-Weekly-3)    |
+| Weekly Planning  | 16/12/2024     | [Weekly Planning Notes](Sprint-3-Weekly-4)    |
 
 ### Client Feedback 
 Feedback from teachers acting as clients can be found here:
 
 | Date           | Link                                          |
 |----------------|-----------------------------------------------|
-| 25/11/24         | [Client Feedback 1](Sprint-3-Client-Feedback-1)       |
+| 25/11/24       | [Client Feedback 1](Sprint-3-Client-Feedback-1)       |
 | [Date]         | [Client Feedback 2](Sprint-3-Client-Feedback-2)       |
 
 
